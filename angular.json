@@ -54,6 +54,10 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "proxyConfig": "proxy.conf.json",
+            "port": 4201
+          },
           "configurations": {
             "production": {
               "buildTarget": "api_news_frontend:build:production"
@@ -88,5 +92,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "127dd5eb-12a8-4911-b5b3-aaa84af1f6c4"
   }
 }
